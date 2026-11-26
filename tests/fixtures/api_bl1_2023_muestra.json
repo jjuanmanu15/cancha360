@@ -1,0 +1,1182 @@
+[
+ {
+  "matchID": 66633,
+  "matchDateTime": "2023-08-19T15:30:00",
+  "matchDateTimeUTC": "2023-08-19T13:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "1. Spieltag",
+   "groupOrderID": 1
+  },
+  "team1": {
+   "teamId": 6,
+   "teamName": "Bayer 04 Leverkusen",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 1635,
+   "teamName": "RB Leipzig",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 2,
+    "pointsTeam2": 1,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 3,
+    "pointsTeam2": 2,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 102674,
+    "scoreTeam1": 1,
+    "scoreTeam2": 0,
+    "matchMinute": 24,
+    "goalGetterID": 19129,
+    "goalGetterName": "J. Frimpong",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102678,
+    "scoreTeam1": 2,
+    "scoreTeam2": 0,
+    "matchMinute": 35,
+    "goalGetterID": 19623,
+    "goalGetterName": "J. Tah",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102680,
+    "scoreTeam1": 2,
+    "scoreTeam2": 1,
+    "matchMinute": 39,
+    "goalGetterID": 18419,
+    "goalGetterName": "D. Olmo",
+    "scoringTeamId": 1635,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102687,
+    "scoreTeam1": 3,
+    "scoreTeam2": 1,
+    "matchMinute": 64,
+    "goalGetterID": 18494,
+    "goalGetterName": "F. Wirtz",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102689,
+    "scoreTeam1": 3,
+    "scoreTeam2": 2,
+    "matchMinute": 71,
+    "goalGetterID": 20224,
+    "goalGetterName": "L. Openda",
+    "scoringTeamId": 1635,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ },
+ {
+  "matchID": 66643,
+  "matchDateTime": "2023-08-26T18:30:00",
+  "matchDateTimeUTC": "2023-08-26T16:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "2. Spieltag",
+   "groupOrderID": 2
+  },
+  "team1": {
+   "teamId": 87,
+   "teamName": "Borussia Mönchengladbach",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 6,
+   "teamName": "Bayer 04 Leverkusen",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 0,
+    "pointsTeam2": 2,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 0,
+    "pointsTeam2": 3,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 102850,
+    "scoreTeam1": 0,
+    "scoreTeam2": 1,
+    "matchMinute": 19,
+    "goalGetterID": 20197,
+    "goalGetterName": "V. Boniface",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102851,
+    "scoreTeam1": 0,
+    "scoreTeam2": 2,
+    "matchMinute": 45,
+    "goalGetterID": 19623,
+    "goalGetterName": "J. Tah",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": true,
+    "comment": null
+   },
+   {
+    "goalID": 102852,
+    "scoreTeam1": 0,
+    "scoreTeam2": 3,
+    "matchMinute": 53,
+    "goalGetterID": 20197,
+    "goalGetterName": "V. Boniface",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ },
+ {
+  "matchID": 66650,
+  "matchDateTime": "2023-09-02T15:30:00",
+  "matchDateTimeUTC": "2023-09-02T13:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "3. Spieltag",
+   "groupOrderID": 3
+  },
+  "team1": {
+   "teamId": 6,
+   "teamName": "Bayer 04 Leverkusen",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 118,
+   "teamName": "SV Darmstadt 98",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 1,
+    "pointsTeam2": 1,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 5,
+    "pointsTeam2": 1,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 102942,
+    "scoreTeam1": 1,
+    "scoreTeam2": 0,
+    "matchMinute": 21,
+    "goalGetterID": 20197,
+    "goalGetterName": "V. Boniface",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102943,
+    "scoreTeam1": 1,
+    "scoreTeam2": 1,
+    "matchMinute": 25,
+    "goalGetterID": 19453,
+    "goalGetterName": "O. Vilhelmsson",
+    "scoringTeamId": 118,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102948,
+    "scoreTeam1": 2,
+    "scoreTeam2": 1,
+    "matchMinute": 49,
+    "goalGetterID": 19318,
+    "goalGetterName": "E. Palacios",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102954,
+    "scoreTeam1": 3,
+    "scoreTeam2": 1,
+    "matchMinute": 61,
+    "goalGetterID": 20197,
+    "goalGetterName": "V. Boniface",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102963,
+    "scoreTeam1": 4,
+    "scoreTeam2": 1,
+    "matchMinute": 67,
+    "goalGetterID": 18716,
+    "goalGetterName": "J. Hofmann",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102964,
+    "scoreTeam1": 5,
+    "scoreTeam2": 1,
+    "matchMinute": 83,
+    "goalGetterID": 19427,
+    "goalGetterName": "A. Hlozek",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ },
+ {
+  "matchID": 66657,
+  "matchDateTime": "2023-09-15T20:30:00",
+  "matchDateTimeUTC": "2023-09-15T18:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "4. Spieltag",
+   "groupOrderID": 4
+  },
+  "team1": {
+   "teamId": 40,
+   "teamName": "FC Bayern München",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 6,
+   "teamName": "Bayer 04 Leverkusen",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 1,
+    "pointsTeam2": 1,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 2,
+    "pointsTeam2": 2,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 103706,
+    "scoreTeam1": 1,
+    "scoreTeam2": 0,
+    "matchMinute": 7,
+    "goalGetterID": 18898,
+    "goalGetterName": "H. Kane",
+    "scoringTeamId": 40,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 103707,
+    "scoreTeam1": 1,
+    "scoreTeam2": 1,
+    "matchMinute": 24,
+    "goalGetterID": 19527,
+    "goalGetterName": "A. Grimaldo",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 103721,
+    "scoreTeam1": 2,
+    "scoreTeam2": 1,
+    "matchMinute": 86,
+    "goalGetterID": 6631,
+    "goalGetterName": "Goretzka",
+    "scoringTeamId": 40,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 103722,
+    "scoreTeam1": 2,
+    "scoreTeam2": 2,
+    "matchMinute": 94,
+    "goalGetterID": 19318,
+    "goalGetterName": "E. Palacios",
+    "scoringTeamId": 6,
+    "isPenalty": true,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ },
+ {
+  "matchID": 66669,
+  "matchDateTime": "2023-09-24T15:30:00",
+  "matchDateTimeUTC": "2023-09-24T13:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "5. Spieltag",
+   "groupOrderID": 5
+  },
+  "team1": {
+   "teamId": 6,
+   "teamName": "Bayer 04 Leverkusen",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 199,
+   "teamName": "1. FC Heidenheim 1846",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 1,
+    "pointsTeam2": 0,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 4,
+    "pointsTeam2": 1,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 103927,
+    "scoreTeam1": 1,
+    "scoreTeam2": 0,
+    "matchMinute": 9,
+    "goalGetterID": 20197,
+    "goalGetterName": "V. Boniface",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 103928,
+    "scoreTeam1": 1,
+    "scoreTeam2": 1,
+    "matchMinute": 58,
+    "goalGetterID": 20199,
+    "goalGetterName": "E. Dinkci",
+    "scoringTeamId": 199,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 103929,
+    "scoreTeam1": 2,
+    "scoreTeam2": 1,
+    "matchMinute": 63,
+    "goalGetterID": 18716,
+    "goalGetterName": "J. Hofmann",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 103930,
+    "scoreTeam1": 3,
+    "scoreTeam2": 1,
+    "matchMinute": 74,
+    "goalGetterID": 20197,
+    "goalGetterName": "V. Boniface",
+    "scoringTeamId": 6,
+    "isPenalty": true,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 103931,
+    "scoreTeam1": 4,
+    "scoreTeam2": 1,
+    "matchMinute": 82,
+    "goalGetterID": 19155,
+    "goalGetterName": "A. Adli",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ },
+ {
+  "matchID": 66678,
+  "matchDateTime": "2023-09-30T15:30:00",
+  "matchDateTimeUTC": "2023-09-30T13:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "6. Spieltag",
+   "groupOrderID": 6
+  },
+  "team1": {
+   "teamId": 81,
+   "teamName": "1. FSV Mainz 05",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 6,
+   "teamName": "Bayer 04 Leverkusen",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 0,
+    "pointsTeam2": 1,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 0,
+    "pointsTeam2": 3,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 104384,
+    "scoreTeam1": 0,
+    "scoreTeam2": 1,
+    "matchMinute": 18,
+    "goalGetterID": 20555,
+    "goalGetterName": "S. van den Berg",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": true,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 104397,
+    "scoreTeam1": 0,
+    "scoreTeam2": 2,
+    "matchMinute": 59,
+    "goalGetterID": 19527,
+    "goalGetterName": "A. Grimaldo",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 104404,
+    "scoreTeam1": 0,
+    "scoreTeam2": 3,
+    "matchMinute": 65,
+    "goalGetterID": 18716,
+    "goalGetterName": "J. Hofmann",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ },
+ {
+  "matchID": 66687,
+  "matchDateTime": "2023-10-08T15:30:00",
+  "matchDateTimeUTC": "2023-10-08T13:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "7. Spieltag",
+   "groupOrderID": 7
+  },
+  "team1": {
+   "teamId": 6,
+   "teamName": "Bayer 04 Leverkusen",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 65,
+   "teamName": "1. FC Köln",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 2,
+    "pointsTeam2": 0,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 3,
+    "pointsTeam2": 0,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 104778,
+    "scoreTeam1": 1,
+    "scoreTeam2": 0,
+    "matchMinute": 22,
+    "goalGetterID": 18716,
+    "goalGetterName": "J. Hofmann",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 104782,
+    "scoreTeam1": 2,
+    "scoreTeam2": 0,
+    "matchMinute": 32,
+    "goalGetterID": 19129,
+    "goalGetterName": "J. Frimpong",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 104789,
+    "scoreTeam1": 3,
+    "scoreTeam2": 0,
+    "matchMinute": 67,
+    "goalGetterID": 20197,
+    "goalGetterName": "V. Boniface",
+    "scoringTeamId": 6,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ },
+ {
+  "matchID": 66656,
+  "matchDateTime": "2023-09-02T15:30:00",
+  "matchDateTimeUTC": "2023-09-02T13:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "3. Spieltag",
+   "groupOrderID": 3
+  },
+  "team1": {
+   "teamId": 16,
+   "teamName": "VfB Stuttgart",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 112,
+   "teamName": "SC Freiburg",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 3,
+    "pointsTeam2": 0,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 5,
+    "pointsTeam2": 0,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 102953,
+    "scoreTeam1": 4,
+    "scoreTeam2": 0,
+    "matchMinute": null,
+    "goalGetterID": 18304,
+    "goalGetterName": "C. Führich",
+    "scoringTeamId": 16,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102939,
+    "scoreTeam1": 1,
+    "scoreTeam2": 0,
+    "matchMinute": 8,
+    "goalGetterID": 18304,
+    "goalGetterName": "C. Führich",
+    "scoringTeamId": 16,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102940,
+    "scoreTeam1": 2,
+    "scoreTeam2": 0,
+    "matchMinute": 17,
+    "goalGetterID": 19545,
+    "goalGetterName": "S. Guirassy",
+    "scoringTeamId": 16,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102941,
+    "scoreTeam1": 3,
+    "scoreTeam2": 0,
+    "matchMinute": 19,
+    "goalGetterID": 19545,
+    "goalGetterName": "S. Guirassy",
+    "scoringTeamId": 16,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102957,
+    "scoreTeam1": 5,
+    "scoreTeam2": 0,
+    "matchMinute": 75,
+    "goalGetterID": 20034,
+    "goalGetterName": "E. Millot",
+    "scoringTeamId": 16,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ },
+ {
+  "matchID": 66649,
+  "matchDateTime": "2023-09-03T17:30:00",
+  "matchDateTimeUTC": "2023-09-03T15:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "3. Spieltag",
+   "groupOrderID": 3
+  },
+  "team1": {
+   "teamId": 80,
+   "teamName": "1. FC Union Berlin",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 1635,
+   "teamName": "RB Leipzig",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 0,
+    "pointsTeam2": 0,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 0,
+    "pointsTeam2": 3,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 102992,
+    "scoreTeam1": 0,
+    "scoreTeam2": 0,
+    "matchMinute": null,
+    "goalGetterID": 0,
+    "goalGetterName": "",
+    "scoringTeamId": null,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102993,
+    "scoreTeam1": 0,
+    "scoreTeam2": 1,
+    "matchMinute": 51,
+    "goalGetterID": 20256,
+    "goalGetterName": "X. Simons",
+    "scoringTeamId": 1635,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102994,
+    "scoreTeam1": 0,
+    "scoreTeam2": 2,
+    "matchMinute": 85,
+    "goalGetterID": 20288,
+    "goalGetterName": "B. Sesko",
+    "scoringTeamId": 1635,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102995,
+    "scoreTeam1": 0,
+    "scoreTeam2": 3,
+    "matchMinute": 87,
+    "goalGetterID": 20288,
+    "goalGetterName": "B. Sesko",
+    "scoringTeamId": 1635,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ },
+ {
+  "matchID": 66636,
+  "matchDateTime": "2023-08-19T15:30:00",
+  "matchDateTimeUTC": "2023-08-19T13:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "1. Spieltag",
+   "groupOrderID": 1
+  },
+  "team1": {
+   "teamId": 175,
+   "teamName": "TSG Hoffenheim",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 112,
+   "teamName": "SC Freiburg",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 0,
+    "pointsTeam2": 2,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 1,
+    "pointsTeam2": 2,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 102681,
+    "scoreTeam1": 0,
+    "scoreTeam2": 1,
+    "matchMinute": 39,
+    "goalGetterID": 20223,
+    "goalGetterName": "Attila Szalai",
+    "scoringTeamId": 112,
+    "isPenalty": false,
+    "isOwnGoal": true,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102684,
+    "scoreTeam1": 0,
+    "scoreTeam2": 2,
+    "matchMinute": 48,
+    "goalGetterID": 16923,
+    "goalGetterName": "R. Sallai",
+    "scoringTeamId": 112,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": true,
+    "comment": null
+   },
+   {
+    "goalID": 102686,
+    "scoreTeam1": 1,
+    "scoreTeam2": 2,
+    "matchMinute": 50,
+    "goalGetterID": 17377,
+    "goalGetterName": "O. Kabak",
+    "scoringTeamId": 175,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ },
+ {
+  "matchID": 66652,
+  "matchDateTime": "2023-09-02T18:30:00",
+  "matchDateTimeUTC": "2023-09-02T16:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "3. Spieltag",
+   "groupOrderID": 3
+  },
+  "team1": {
+   "teamId": 87,
+   "teamName": "Borussia Mönchengladbach",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 40,
+   "teamName": "FC Bayern München",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 1,
+    "pointsTeam2": 0,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 1,
+    "pointsTeam2": 2,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 102966,
+    "scoreTeam1": 1,
+    "scoreTeam2": 0,
+    "matchMinute": 30,
+    "goalGetterID": 19286,
+    "goalGetterName": "K. Itakura",
+    "scoringTeamId": 87,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102971,
+    "scoreTeam1": 1,
+    "scoreTeam2": 1,
+    "matchMinute": 58,
+    "goalGetterID": 17087,
+    "goalGetterName": "Leroy Sané",
+    "scoringTeamId": 40,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102972,
+    "scoreTeam1": 1,
+    "scoreTeam2": 2,
+    "matchMinute": 87,
+    "goalGetterID": 19490,
+    "goalGetterName": "M. Tel",
+    "scoringTeamId": 40,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ },
+ {
+  "matchID": 66637,
+  "matchDateTime": "2023-08-19T15:30:00",
+  "matchDateTimeUTC": "2023-08-19T13:30:00Z",
+  "leagueSeason": 2023,
+  "leagueShortcut": "bl1",
+  "group": {
+   "groupName": "1. Spieltag",
+   "groupOrderID": 1
+  },
+  "team1": {
+   "teamId": 95,
+   "teamName": "FC Augsburg",
+   "shortName": null
+  },
+  "team2": {
+   "teamId": 87,
+   "teamName": "Borussia Mönchengladbach",
+   "shortName": null
+  },
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultName": "Halbzeitergebnis",
+    "pointsTeam1": 3,
+    "pointsTeam2": 3,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime"
+   },
+   {
+    "resultName": "Endergebnis",
+    "pointsTeam1": 4,
+    "pointsTeam2": 4,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 102672,
+    "scoreTeam1": 0,
+    "scoreTeam2": 1,
+    "matchMinute": 13,
+    "goalGetterID": 19286,
+    "goalGetterName": "K. Itakura",
+    "scoringTeamId": 87,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102675,
+    "scoreTeam1": 0,
+    "scoreTeam2": 2,
+    "matchMinute": 27,
+    "goalGetterID": 20148,
+    "goalGetterName": "T. Cvancara",
+    "scoringTeamId": 87,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102677,
+    "scoreTeam1": 1,
+    "scoreTeam2": 2,
+    "matchMinute": 29,
+    "goalGetterID": 18554,
+    "goalGetterName": "E. Rexhbiecaj",
+    "scoringTeamId": 95,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102679,
+    "scoreTeam1": 1,
+    "scoreTeam2": 3,
+    "matchMinute": 37,
+    "goalGetterID": 20038,
+    "goalGetterName": "N. Ngoumou",
+    "scoringTeamId": 87,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102683,
+    "scoreTeam1": 2,
+    "scoreTeam2": 3,
+    "matchMinute": 41,
+    "goalGetterID": 15175,
+    "goalGetterName": "Bauer, Maximilian",
+    "scoringTeamId": 95,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102685,
+    "scoreTeam1": 3,
+    "scoreTeam2": 3,
+    "matchMinute": 52,
+    "goalGetterID": 14997,
+    "goalGetterName": "S. Michel",
+    "scoringTeamId": 95,
+    "isPenalty": true,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102691,
+    "scoreTeam1": 4,
+    "scoreTeam2": 3,
+    "matchMinute": 76,
+    "goalGetterID": 18654,
+    "goalGetterName": "R. Vargas",
+    "scoringTeamId": 95,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 102693,
+    "scoreTeam1": 4,
+    "scoreTeam2": 4,
+    "matchMinute": 97,
+    "goalGetterID": 20148,
+    "goalGetterName": "T. Cvancara",
+    "scoringTeamId": 87,
+    "isPenalty": true,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ]
+ }
+]

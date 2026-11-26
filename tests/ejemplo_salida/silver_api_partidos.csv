@@ -1,0 +1,13 @@
+partido_id_api,fecha,fecha_utc,temporada,jornada,local_id,local,visitante_id,visitante,goles_local,goles_visitante,goles_local_ht,goles_visitante_ht,resultado,puntos_local,puntos_visitante
+66633,2023-08-19,2023-08-19 13:30,2023,1,6,Bayer 04 Leverkusen,1635,RB Leipzig,3,2,2,1,L,3,0
+66636,2023-08-19,2023-08-19 13:30,2023,1,175,TSG Hoffenheim,112,SC Freiburg,1,2,0,2,V,0,3
+66637,2023-08-19,2023-08-19 13:30,2023,1,95,FC Augsburg,87,Borussia Mönchengladbach,4,4,3,3,E,1,1
+66643,2023-08-26,2023-08-26 16:30,2023,2,87,Borussia Mönchengladbach,6,Bayer 04 Leverkusen,0,3,0,2,V,0,3
+66650,2023-09-02,2023-09-02 13:30,2023,3,6,Bayer 04 Leverkusen,118,SV Darmstadt 98,5,1,1,1,L,3,0
+66652,2023-09-02,2023-09-02 16:30,2023,3,87,Borussia Mönchengladbach,40,FC Bayern München,1,2,1,0,V,0,3
+66656,2023-09-02,2023-09-02 13:30,2023,3,16,VfB Stuttgart,112,SC Freiburg,5,0,3,0,L,3,0
+66649,2023-09-03,2023-09-03 15:30,2023,3,80,1. FC Union Berlin,1635,RB Leipzig,0,3,0,0,V,0,3
+66657,2023-09-15,2023-09-15 18:30,2023,4,40,FC Bayern München,6,Bayer 04 Leverkusen,2,2,1,1,E,1,1
+66669,2023-09-24,2023-09-24 13:30,2023,5,6,Bayer 04 Leverkusen,199,1. FC Heidenheim 1846,4,1,1,0,L,3,0
+66678,2023-09-30,2023-09-30 13:30,2023,6,81,1. FSV Mainz 05,6,Bayer 04 Leverkusen,0,3,0,1,V,0,3
+66687,2023-10-08,2023-10-08 13:30,2023,7,6,Bayer 04 Leverkusen,65,1. FC Köln,3,0,2,0,L,3,0

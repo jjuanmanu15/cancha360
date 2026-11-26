@@ -1,0 +1,224 @@
+match_id,partido_id_api,fecha,jornada,player_id,jugador,team_id_sb,equipo,rival,condicion,titular,posicion_principal,grupo_posicion,minutos_jugados,pases,pases_completos,tiros,tiros_a_puerta,goles_sb,xg,presiones,eventos_totales,tipos_evento,goles_api,autogoles_api,goles_equipo,goles_rival,puntos_equipo,resultado_equipo
+3895052,66633,2023-08-19,1,28239,Adam Hložek,904,Bayer 04 Leverkusen,RB Leipzig,Local,False,Right Center Forward,Delantero,7.53,4,3,0,0,0,0.0,3,23,8,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,10336,Alejandro Grimaldo García,904,Bayer 04 Leverkusen,RB Leipzig,Local,True,Left Wing Back,Defensa,98.85,41,30,1,0,0,0.1271,10,120,9,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,196651,Arthur Augusto de Matos Soares,904,Bayer 04 Leverkusen,RB Leipzig,Local,False,Right Wing Back,Defensa,18.4,7,6,1,1,0,0.0243,0,26,7,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,30606,Edmond Fayçal Tapsoba,904,Bayer 04 Leverkusen,RB Leipzig,Local,True,Left Center Back,Defensa,98.85,59,51,0,0,0,0.0,5,178,12,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,28268,Exequiel Alejandro Palacios,904,Bayer 04 Leverkusen,RB Leipzig,Local,True,Right Defensive Midfield,Mediocampo,98.85,66,57,0,0,0,0.0,17,211,13,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,40724,Florian Wirtz,904,Bayer 04 Leverkusen,RB Leipzig,Local,True,Left Wing,Delantero,77.6,30,24,2,2,1,0.4496,13,124,12,1,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,3500,Granit Xhaka,904,Bayer 04 Leverkusen,RB Leipzig,Local,True,Left Defensive Midfield,Mediocampo,98.85,48,41,1,1,0,0.0207,9,171,14,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,32712,Jeremie Frimpong,904,Bayer 04 Leverkusen,RB Leipzig,Local,True,Right Wing Back,Defensa,78.33,27,21,1,1,1,0.4915,10,105,13,1,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,8804,Jonas Hofmann,904,Bayer 04 Leverkusen,RB Leipzig,Local,True,Right Wing,Delantero,91.32,40,31,1,0,0,0.0387,22,152,12,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,8221,Jonathan Tah,904,Bayer 04 Leverkusen,RB Leipzig,Local,True,Center Back,Defensa,98.85,52,50,1,1,1,0.1577,6,158,13,1,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,8667,Lukáš Hrádecký,904,Bayer 04 Leverkusen,RB Leipzig,Local,True,Goalkeeper,Portero,98.85,26,18,0,0,0,0.0,0,67,5,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,8403,Nadiem Amiri,904,Bayer 04 Leverkusen,RB Leipzig,Local,False,Left Center Forward,Delantero,7.3,5,3,0,0,0,0.0,2,15,4,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,27133,Odilon Kossonou,904,Bayer 04 Leverkusen,RB Leipzig,Local,True,Right Center Back,Defensa,98.85,52,43,0,0,0,0.0,14,155,11,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,9195,Robert Andrich,904,Bayer 04 Leverkusen,RB Leipzig,Local,False,Center Defensive Midfield,Mediocampo,21.25,4,4,0,0,0,0.0,6,18,7,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,32289,Victor Okoh Boniface,904,Bayer 04 Leverkusen,RB Leipzig,Local,True,Center Forward,Delantero,91.55,20,14,3,1,0,0.2137,5,121,15,0,0,3,2,3,Ganado
+3895052,66633,2023-08-19,1,8211,Benjamin Henrichs,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,True,Right Back,Defensa,98.85,63,49,5,2,0,0.1672,12,205,13,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,16532,Daniel Olmo Carvajal,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,True,Left Center Forward,Delantero,98.85,37,29,1,1,1,0.0925,28,157,14,1,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,12034,David Raum,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,True,Left Back,Defensa,98.85,77,55,0,0,0,0.0,5,197,10,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,5625,Emil Peter Forsberg,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,False,Center Forward,Delantero,21.1,7,6,0,0,0,0.0,3,32,6,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,74659,Fabio Carvalho,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,False,Left Defensive Midfield,Mediocampo,12.78,6,6,0,0,0,0.0,2,26,6,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,16275,Ikoma Loïs Openda,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,True,Right Center Forward,Delantero,77.75,16,14,4,1,1,1.0845,19,97,13,1,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,15155,Janis Blaswich,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,True,Goalkeeper,Portero,98.85,48,43,0,0,0,0.0,0,131,5,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,40185,Junior Castello Lukeba,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,False,Left Center Back,Defensa,34.33,27,26,0,0,0,0.0,5,86,8,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,8222,Kevin Kampl,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,False,Right Defensive Midfield,Mediocampo,34.33,27,25,0,0,0,0.0,5,85,8,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,30360,Mohamed Simakan,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,True,Right Center Back,Defensa,98.85,92,89,0,0,0,0.0,12,282,13,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,39460,Nicolas Seiwald,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,True,Right Defensive Midfield,Mediocampo,64.52,22,20,0,0,0,0.0,23,96,11,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,5557,Timo Werner,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,True,Left Midfield,Mediocampo,64.78,16,8,1,0,0,0.0421,12,96,11,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,8509,Willi Orban,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,True,Left Center Back,Defensa,98.85,93,83,0,0,0,0.0,9,278,13,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,8769,Xaver Schlager,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,True,Left Defensive Midfield,Mediocampo,86.07,41,34,1,0,0,0.0218,21,154,13,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,39167,Xavi Simons,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,True,Right Midfield,Mediocampo,64.52,23,21,0,0,0,0.0,14,99,11,0,0,2,3,0,Perdido
+3895052,66633,2023-08-19,1,5536,Yussuf Yurary Poulsen,182,RB Leipzig,Bayer 04 Leverkusen,Visitante,False,Center Forward,Delantero,34.07,5,4,2,2,0,0.3141,5,38,9,0,0,2,3,0,Perdido
+3895060,66643,2023-08-26,2,28239,Adam Hložek,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,False,Right Wing,Delantero,12.4,2,2,1,1,0,0.3165,4,16,6,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,10336,Alejandro Grimaldo García,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,True,Left Wing Back,Defensa,99.82,62,51,1,0,0,0.1009,5,180,12,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,196651,Arthur Augusto de Matos Soares,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,False,Right Wing Back,Defensa,24.38,15,14,0,0,0,0.0,2,48,7,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,30606,Edmond Fayçal Tapsoba,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,True,Left Center Back,Defensa,99.82,90,80,0,0,0,0.0,8,260,12,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,28268,Exequiel Alejandro Palacios,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,True,Right Defensive Midfield,Mediocampo,75.62,73,69,2,0,0,0.0361,6,233,13,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,40724,Florian Wirtz,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,True,Left Wing,Delantero,99.82,75,60,1,1,0,0.0349,12,285,12,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,3500,Granit Xhaka,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,True,Left Defensive Midfield,Mediocampo,99.82,121,114,1,0,0,0.0443,6,365,14,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,261630,Gustavo Adolfo Puerta Molano,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,False,Center Attacking Midfield,Mediocampo,5.32,2,2,0,0,0,0.0,2,13,5,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,32712,Jeremie Frimpong,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,True,Right Wing Back,Defensa,75.43,27,23,1,1,0,0.0374,8,117,14,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,8804,Jonas Hofmann,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,True,Right Wing,Delantero,87.42,68,60,5,3,0,0.58,9,232,11,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,8221,Jonathan Tah,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,True,Center Back,Defensa,99.82,57,55,1,1,1,0.1664,9,182,11,1,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,49337,Josip Stanišić,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,False,Right Center Back,Defensa,12.45,8,8,0,0,0,0.0,2,21,5,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,8667,Lukáš Hrádecký,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,True,Goalkeeper,Portero,99.82,32,24,0,0,0,0.0,0,93,5,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,27133,Odilon Kossonou,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,True,Right Center Back,Defensa,87.37,52,47,0,0,0,0.0,8,166,12,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,9195,Robert Andrich,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,False,Right Defensive Midfield,Mediocampo,24.2,25,22,0,0,0,0.0,6,82,8,0,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,32289,Victor Okoh Boniface,904,Bayer 04 Leverkusen,Borussia Mönchengladbach,Visitante,True,Center Forward,Delantero,94.5,28,23,11,4,2,1.4034,3,169,12,2,0,3,0,3,Ganado
+3895060,66643,2023-08-26,2,3230,Alassane Pléa,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,True,Center Attacking Midfield,Mediocampo,99.82,46,32,1,0,0,0.0234,13,181,12,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,12323,Florian Neuhaus,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,True,Left Defensive Midfield,Mediocampo,72.97,36,30,0,0,0,0.0,8,109,11,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,7198,Franck Honorat,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,True,Right Wing Back,Defensa,85.38,50,39,1,1,0,0.0709,15,145,8,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,343893,Grant-Leon Ranos,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,False,Center Attacking Midfield,Mediocampo,14.53,6,5,1,0,0,0.0299,9,33,7,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,29003,Jonas Omlin,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,True,Goalkeeper,Portero,99.82,38,30,0,0,0,0.0,0,108,6,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,36830,Joseph Scally,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,True,Left Wing Back,Defensa,99.82,38,28,1,0,0,0.007,13,132,13,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,8816,Julian Weigl,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,True,Right Defensive Midfield,Mediocampo,99.82,57,49,0,0,0,0.0,28,193,10,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,29595,Ko Itakura,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,True,Center Back,Defensa,93.93,42,37,1,1,0,0.093,17,139,12,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,369243,Lukas Ullrich,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,False,Left Back,Defensa,5.88,2,2,0,0,0,0.0,1,9,5,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,9174,Marvin Friedrich,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,True,Right Center Back,Defensa,99.82,48,44,4,0,0,0.2031,15,174,11,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,8068,Maximilian Wöber,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,True,Left Center Back,Defensa,99.82,56,48,0,0,0,0.0,15,173,10,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,25039,Nathan Ngoumou Minpole,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,True,Left Wing,Delantero,73.2,26,21,0,0,0,0.0,24,138,13,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,11399,Robin Hack,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,False,Right Wing,Delantero,26.62,12,11,0,0,0,0.0,12,48,7,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,48396,Rocco Reitz,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,False,Left Defensive Midfield,Mediocampo,26.85,18,17,0,0,0,0.0,16,81,8,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,45567,Tomáš Čvančara,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,True,Center Forward,Delantero,85.28,23,18,3,0,0,0.372,18,139,12,0,0,0,3,0,Perdido
+3895060,66643,2023-08-26,2,135777,Yvandro Borges Sanches,185,Borussia Mönchengladbach,Bayer 04 Leverkusen,Local,False,Left Wing,Delantero,14.43,4,2,0,0,0,0.0,3,17,5,0,0,0,3,0,Perdido
+3895067,66650,2023-09-02,3,28239,Adam Hložek,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,False,Left Wing,Delantero,14.3,10,9,1,1,1,0.5853,1,34,7,1,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,10336,Alejandro Grimaldo García,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,True,Left Wing Back,Defensa,97.42,58,47,4,1,0,0.3035,7,177,13,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,30606,Edmond Fayçal Tapsoba,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,True,Left Center Back,Defensa,98.15,108,101,1,0,0,0.0721,6,333,12,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,28268,Exequiel Alejandro Palacios,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,True,Right Defensive Midfield,Mediocampo,69.98,81,75,1,1,1,0.0697,11,264,14,1,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,40724,Florian Wirtz,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,True,Left Wing,Delantero,83.5,64,52,2,1,0,0.0906,11,249,11,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,3500,Granit Xhaka,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,True,Left Defensive Midfield,Mediocampo,83.85,118,109,1,1,0,0.0405,12,368,13,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,32712,Jeremie Frimpong,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,True,Right Wing Back,Defensa,75.08,28,23,2,1,0,0.1701,4,108,10,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,8804,Jonas Hofmann,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,True,Right Wing,Delantero,98.15,66,56,4,3,1,0.5716,12,221,10,1,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,8221,Jonathan Tah,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,True,Center Back,Defensa,75.13,68,63,0,0,0,0.0,3,188,10,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,49337,Josip Stanišić,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,False,Right Center Back,Defensa,23.02,22,20,0,0,0,0.0,0,64,6,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,8667,Lukáš Hrádecký,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,True,Goalkeeper,Portero,98.15,21,20,0,0,0,0.0,0,57,5,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,41411,Nathan Tella,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,False,Right Wing Back,Defensa,23.07,10,10,1,1,0,0.2644,2,44,8,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,114833,Noah Mbamba,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,False,Right Defensive Midfield,Mediocampo,14.65,17,17,1,0,0,0.0467,4,69,9,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,27133,Odilon Kossonou,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,True,Right Center Back,Defensa,98.15,83,76,0,0,0,0.0,5,245,11,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,9195,Robert Andrich,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,False,Left Defensive Midfield,Mediocampo,28.17,36,34,0,0,0,0.0,1,100,5,0,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,32289,Victor Okoh Boniface,904,Bayer 04 Leverkusen,SV Darmstadt 98,Local,True,Center Forward,Delantero,98.15,30,27,7,3,2,1.0901,7,184,12,2,0,5,1,3,Ganado
+3895067,66650,2023-09-02,3,39160,Bartol Franjić,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,True,Center Defensive Midfield,Mediocampo,98.15,33,30,0,0,0,0.0,8,117,13,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,35578,Christoph Klarer,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,True,Right Center Back,Defensa,98.15,33,23,0,0,0,0.0,15,117,11,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,11814,Christoph Zimmermann,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,True,Center Back,Defensa,69.78,10,10,0,0,0,0.0,2,42,8,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,8606,Emir Karic,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,False,Left Wing Back,Defensa,72.82,27,18,0,0,0,0.0,12,91,9,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,9222,Fabian Holland,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,True,Left Center Midfield,Mediocampo,98.05,27,21,0,0,0,0.0,26,130,14,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,30742,Fabian Nürnberger,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,True,Left Wing Back,Defensa,22.4,7,4,0,0,0,0.0,5,17,6,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,34612,Filip Stojilković,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,False,Right Center Forward,Delantero,35.85,3,0,0,0,0,0.0,3,18,4,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,48655,Luca Pfeiffer,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,True,Right Center Forward,Delantero,98.15,18,15,0,0,0,0.0,18,107,11,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,8919,Marcel Schuhen,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,True,Goalkeeper,Portero,98.15,40,16,0,0,0,0.0,0,113,5,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,9225,Marvin Mehlem,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,True,Right Center Midfield,Mediocampo,72.43,29,22,0,0,0,0.0,23,129,12,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,153361,Matej Maglica,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,False,Left Center Back,Defensa,25.72,7,6,0,0,0,0.0,7,30,7,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,15797,Matthias Bader,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,True,Right Wing Back,Defensa,98.15,42,29,0,0,0,0.0,16,145,10,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,42543,Oscar Vilhelmsson,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,True,Left Center Forward,Delantero,62.3,7,3,3,1,1,0.5429,13,65,10,1,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,15869,Thomas Poppler Isherwood,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,True,Left Center Back,Defensa,62.3,14,10,0,0,0,0.0,5,47,10,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,9209,Tim Skarke,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,False,Right Midfield,Mediocampo,35.85,5,4,2,0,0,0.0363,4,33,9,0,0,1,5,0,Perdido
+3895067,66650,2023-09-02,3,9219,Tobias Kempe,872,SV Darmstadt 98,Bayer 04 Leverkusen,Visitante,False,Left Defensive Midfield,Mediocampo,25.72,8,6,0,0,0,0.0,6,31,7,0,0,1,5,0,Perdido
+3895074,66657,2023-09-15,4,28239,Adam Hložek,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,False,Right Center Forward,Delantero,9.08,0,0,0,0,0,0.0,3,4,2,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,10336,Alejandro Grimaldo García,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,True,Left Back,Defensa,100.43,66,58,2,1,1,0.0989,16,214,14,1,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,33401,Amine Adli,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,False,Right Midfield,Mediocampo,17.3,8,6,0,0,0,0.0,0,22,4,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,30606,Edmond Fayçal Tapsoba,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,True,Left Center Back,Defensa,91.35,64,61,0,0,0,0.0,10,210,10,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,28268,Exequiel Alejandro Palacios,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,False,Right Defensive Midfield,Mediocampo,53.4,43,38,1,1,1,0.7835,8,140,13,1,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,40724,Florian Wirtz,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,True,Center Attacking Midfield,Mediocampo,96.78,65,54,1,0,0,0.3601,32,274,14,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,3500,Granit Xhaka,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,True,Left Defensive Midfield,Mediocampo,100.43,79,71,1,1,0,0.0061,15,260,14,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,32712,Jeremie Frimpong,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,True,Right Wing Back,Defensa,83.13,34,21,0,0,0,0.0,12,120,12,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,8804,Jonas Hofmann,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,True,Right Wing,Delantero,96.88,65,54,0,0,0,0.0,17,233,15,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,8221,Jonathan Tah,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,True,Center Back,Defensa,100.43,57,57,0,0,0,0.0,8,177,9,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,8667,Lukáš Hrádecký,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,True,Goalkeeper,Portero,100.43,27,22,0,0,0,0.0,0,73,5,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,8403,Nadiem Amiri,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,False,Left Midfield,Mediocampo,3.32,0,0,0,0,0,0.0,2,5,4,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,27133,Odilon Kossonou,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,True,Right Center Back,Defensa,100.43,48,46,0,0,0,0.0,14,178,13,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,38004,Piero Martín Hincapié Reyna,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,False,Left Center Back,Defensa,3.55,0,0,0,0,0,0.0,0,0,0,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,9195,Robert Andrich,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,True,Right Defensive Midfield,Mediocampo,47.03,32,25,0,0,0,0.0,3,98,9,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,32289,Victor Okoh Boniface,904,Bayer 04 Leverkusen,FC Bayern München,Visitante,True,Center Forward,Delantero,99.8,15,9,8,2,0,0.9694,11,120,12,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,12365,Alphonso Davies,169,FC Bayern München,Bayer 04 Leverkusen,Local,True,Left Back,Defensa,100.43,62,58,0,0,0,0.0,10,215,16,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,8519,Dayotchanculle Upamecano,169,FC Bayern München,Bayer 04 Leverkusen,Local,True,Right Center Back,Defensa,100.43,79,72,1,0,0,0.0515,17,252,13,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,10955,Harry Kane,169,FC Bayern München,Bayer 04 Leverkusen,Local,True,Center Forward,Delantero,86.82,17,9,2,2,1,0.8573,13,96,11,1,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,39565,Jamal Musiala,169,FC Bayern München,Bayer 04 Leverkusen,Local,False,Center Attacking Midfield,Mediocampo,38.38,22,20,0,0,0,0.0,9,87,12,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,3499,Jean-Eric Maxim Choupo-Moting,169,FC Bayern München,Bayer 04 Leverkusen,Local,False,Center Forward,Delantero,13.62,1,1,0,0,0,0.0,4,16,7,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,5579,Joshua Kimmich,169,FC Bayern München,Bayer 04 Leverkusen,Local,True,Right Defensive Midfield,Mediocampo,62.27,70,61,1,1,0,0.02,10,201,11,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,8506,Konrad Laimer,169,FC Bayern München,Bayer 04 Leverkusen,Local,True,Right Back,Defensa,86.87,61,56,2,1,0,0.1369,32,221,14,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,6324,Leon Goretzka,169,FC Bayern München,Bayer 04 Leverkusen,Local,True,Left Defensive Midfield,Mediocampo,100.43,53,45,2,2,1,0.3488,13,155,9,1,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,3053,Leroy Sané,169,FC Bayern München,Bayer 04 Leverkusen,Local,True,Right Wing,Delantero,100.43,50,35,2,1,0,0.1187,12,186,14,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,44737,Mathys Tel,169,FC Bayern München,Bayer 04 Leverkusen,Local,False,Left Wing,Delantero,29.08,12,12,0,0,0,0.0,6,49,9,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,8069,Matthijs de Ligt,169,FC Bayern München,Bayer 04 Leverkusen,Local,False,Center Back,Defensa,13.57,2,2,0,0,0,0.0,1,5,4,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,43565,Min Jae Kim,169,FC Bayern München,Bayer 04 Leverkusen,Local,True,Left Center Back,Defensa,100.43,99,91,1,0,0,0.0782,7,292,12,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,15890,Noussair Mazraoui,169,FC Bayern München,Bayer 04 Leverkusen,Local,False,Right Back,Defensa,38.17,17,13,0,0,0,0.0,6,54,9,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,8400,Serge Gnabry,169,FC Bayern München,Bayer 04 Leverkusen,Local,True,Left Wing,Delantero,71.35,30,23,4,1,0,0.4962,24,141,14,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,8208,Sven Ulreich,169,FC Bayern München,Bayer 04 Leverkusen,Local,True,Goalkeeper,Portero,100.43,36,25,0,0,0,0.0,0,106,5,0,0,2,2,1,Empatado
+3895074,66657,2023-09-15,4,5562,Thomas Müller,169,FC Bayern München,Bayer 04 Leverkusen,Local,True,Center Attacking Midfield,Mediocampo,62.05,26,22,1,1,0,0.1019,20,109,13,0,0,2,2,1,Empatado
+3895086,66669,2023-09-24,5,31744,Adrian Beck,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,False,Center Attacking Midfield,Mediocampo,32.95,14,11,0,0,0,0.0,13,58,6,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,15693,Denis Thomalla,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,False,Left Wing,Delantero,14.95,8,8,0,0,0,0.0,2,26,6,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,67007,Eren Sami Dinkçi,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,True,Right Wing,Delantero,82.52,9,9,1,1,1,0.0803,31,108,12,1,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,48860,Florian Pick,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,False,Right Defensive Midfield,Mediocampo,26.98,11,8,0,0,0,0.0,2,47,8,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,31310,Jan-Niklas Beste,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,True,Left Wing,Delantero,82.42,19,11,0,0,0,0.0,28,122,13,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,9109,Jonas Föhrenbach,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,True,Left Back,Defensa,97.37,45,31,0,0,0,0.0,14,127,12,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,9205,Kevin Müller,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,True,Goalkeeper,Portero,97.37,42,27,0,0,0,0.0,0,117,5,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,24947,Kevin Sessa,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,False,Right Wing,Delantero,14.85,6,6,0,0,0,0.0,3,24,4,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,133483,Lennard Maloney,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,True,Right Defensive Midfield,Mediocampo,97.37,40,28,0,0,0,0.0,23,152,14,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,74089,Marvin Pieringer,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,False,Center Forward,Delantero,15.02,5,5,0,0,0,0.0,6,24,6,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,9201,Nikola Dovedan,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,True,Center Attacking Midfield,Mediocampo,64.42,16,11,0,0,0,0.0,36,110,13,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,9203,Norman Theuerkauf,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,True,Left Defensive Midfield,Mediocampo,70.38,14,13,0,0,0,0.0,8,55,9,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,48959,Omar Haktab Traorè,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,True,Right Back,Defensa,97.37,38,30,0,0,0,0.0,21,130,13,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,10303,Patrick Mainka,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,True,Right Center Back,Defensa,97.37,31,29,0,0,0,0.0,23,116,10,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,11382,Tim Kleindienst,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,True,Center Forward,Delantero,82.35,20,12,1,1,0,0.2465,21,101,13,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,46430,Tim Siersleben,201,1. FC Heidenheim 1846,Bayer 04 Leverkusen,Visitante,True,Left Center Back,Defensa,97.37,46,37,0,0,0,0.0,14,145,10,0,0,1,4,0,Perdido
+3895086,66669,2023-09-24,5,28239,Adam Hložek,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,False,Center Forward,Delantero,12.0,3,1,0,0,0,0.0,2,16,7,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,10336,Alejandro Grimaldo García,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,True,Left Wing Back,Defensa,85.25,68,59,1,1,0,0.1077,9,198,13,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,33401,Amine Adli,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,False,Left Wing,Delantero,25.75,19,15,1,1,1,0.0647,2,64,8,1,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,30606,Edmond Fayçal Tapsoba,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,True,Left Center Back,Defensa,97.37,111,106,0,0,0,0.0,8,338,12,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,28268,Exequiel Alejandro Palacios,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,True,Right Defensive Midfield,Mediocampo,71.67,108,101,0,0,0,0.0,10,320,10,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,40724,Florian Wirtz,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,True,Left Attacking Midfield,Mediocampo,71.62,56,50,3,1,0,0.2739,17,207,12,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,3500,Granit Xhaka,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,True,Left Defensive Midfield,Mediocampo,97.37,125,118,0,0,0,0.0,7,346,10,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,32712,Jeremie Frimpong,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,True,Right Wing Back,Defensa,79.65,53,43,2,1,0,0.1764,9,193,12,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,8804,Jonas Hofmann,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,True,Right Attacking Midfield,Mediocampo,97.37,72,60,4,2,1,0.6013,16,212,10,1,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,8221,Jonathan Tah,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,True,Center Back,Defensa,97.37,77,74,0,0,0,0.0,9,228,11,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,8667,Lukáš Hrádecký,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,True,Goalkeeper,Portero,97.37,27,27,0,0,0,0.0,0,70,5,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,41411,Nathan Tella,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,False,Right Wing,Delantero,17.72,7,6,0,0,0,0.0,3,22,5,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,27133,Odilon Kossonou,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,True,Right Center Back,Defensa,97.37,87,82,1,0,0,0.0311,8,275,15,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,38004,Piero Martín Hincapié Reyna,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,False,Left Back,Defensa,12.12,16,16,0,0,0,0.0,2,43,4,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,9195,Robert Andrich,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,False,Right Defensive Midfield,Mediocampo,25.7,16,14,0,0,0,0.0,4,52,7,0,0,4,1,3,Ganado
+3895086,66669,2023-09-24,5,32289,Victor Okoh Boniface,904,Bayer 04 Leverkusen,1. FC Heidenheim 1846,Local,True,Center Forward,Delantero,85.37,28,19,9,4,2,2.4533,3,160,13,2,0,4,1,3,Ganado
+3895095,66678,2023-09-30,6,10480,Anthony Caci,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,True,Left Wing Back,Defensa,96.32,51,38,0,0,0,0.0,13,141,12,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,4381,Anwar El Ghazi,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,False,Left Attacking Midfield,Mediocampo,25.45,10,7,1,0,0,0.0417,4,42,11,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,11818,Aymen Barkok,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,False,Right Wing Back,Defensa,25.55,18,15,1,0,0,0.0539,7,69,10,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,363583,Brajan Gruda,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,True,Right Wing,Delantero,76.9,32,22,1,1,0,0.0257,18,147,13,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,8676,Danny Vieira da Costa,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,True,Right Wing Back,Defensa,70.87,35,24,0,0,0,0.0,16,125,9,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,8207,Dominik Kohr,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,True,Left Defensive Midfield,Mediocampo,71.1,41,38,1,0,0,0.0388,24,148,11,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,3913,Edimilson Fernandes,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,True,Left Center Back,Defensa,96.32,65,56,1,0,0,0.0111,11,197,13,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,5623,Jae-Sung Lee,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,True,Left Wing,Delantero,70.77,30,22,0,0,0,0.0,17,109,11,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,11278,Karim Onisiwo,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,True,Center Forward,Delantero,85.7,21,16,3,2,0,0.1638,19,145,15,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,23402,Leandro Barreiro Martins,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,True,Right Defensive Midfield,Mediocampo,96.32,50,44,0,0,0,0.0,21,177,11,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,7208,Ludovic Ajorque,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,False,Center Forward,Delantero,19.42,9,8,0,0,0,0.0,2,38,8,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,11819,Marco Richter,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,False,Right Attacking Midfield,Mediocampo,10.62,7,3,0,0,0,0.0,2,26,6,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,19405,Robin Zentner,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,True,Goalkeeper,Portero,96.32,34,25,0,0,0,0.0,0,92,5,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,15458,Sepp van den Berg,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,True,Right Center Back,Defensa,96.32,53,46,0,0,0,0.0,7,154,12,0,1,0,3,0,Perdido
+3895095,66678,2023-09-30,6,8559,Stefan Bell,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,True,Center Back,Defensa,96.32,54,48,1,0,0,0.0547,6,167,13,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,38917,Tom Krauß,177,1. FSV Mainz 05,Bayer 04 Leverkusen,Local,False,Left Defensive Midfield,Mediocampo,25.22,17,13,1,0,0,0.0455,2,56,9,0,0,0,3,0,Perdido
+3895095,66678,2023-09-30,6,28239,Adam Hložek,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,False,Center Forward,Delantero,16.13,5,2,0,0,0,0.0,3,29,9,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,10336,Alejandro Grimaldo García,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,True,Left Wing Back,Defensa,96.32,67,54,2,1,1,0.129,23,222,15,1,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,33401,Amine Adli,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,False,Left Attacking Midfield,Mediocampo,31.42,12,9,1,0,0,0.0402,12,51,11,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,30606,Edmond Fayçal Tapsoba,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,True,Left Center Back,Defensa,96.32,85,76,0,0,0,0.0,8,251,10,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,28268,Exequiel Alejandro Palacios,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,True,Right Defensive Midfield,Mediocampo,96.32,96,91,0,0,0,0.0,19,301,15,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,40724,Florian Wirtz,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,True,Right Attacking Midfield,Mediocampo,64.9,26,21,0,0,0,0.0,31,134,12,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,3500,Granit Xhaka,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,True,Left Defensive Midfield,Mediocampo,80.7,88,86,0,0,0,0.0,13,269,9,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,32712,Jeremie Frimpong,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,True,Right Wing Back,Defensa,87.68,28,20,0,0,0,0.0,10,102,10,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,8804,Jonas Hofmann,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,True,Left Attacking Midfield,Mediocampo,87.78,44,34,2,1,1,0.1358,20,152,9,1,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,8221,Jonathan Tah,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,True,Center Back,Defensa,96.32,67,64,0,0,0,0.0,9,208,9,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,49337,Josip Stanišić,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,False,Right Wing Back,Defensa,8.63,4,3,0,0,0,0.0,2,9,5,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,8667,Lukáš Hrádecký,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,True,Goalkeeper,Portero,96.32,28,22,0,0,0,0.0,0,73,5,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,8403,Nadiem Amiri,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,False,Right Attacking Midfield,Mediocampo,8.53,1,0,0,0,0,0.0,2,15,8,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,27133,Odilon Kossonou,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,True,Right Center Back,Defensa,96.32,65,56,0,0,0,0.0,21,227,13,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,9195,Robert Andrich,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,False,Left Defensive Midfield,Mediocampo,15.62,6,5,0,0,0,0.0,3,26,7,0,0,3,0,3,Ganado
+3895095,66678,2023-09-30,6,32289,Victor Okoh Boniface,904,Bayer 04 Leverkusen,1. FSV Mainz 05,Visitante,True,Center Forward,Delantero,80.18,13,8,1,1,0,0.4886,13,103,11,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,382352,Damion Lamar Downs,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,False,Center Forward,Delantero,2.13,0,0,0,0,0,0.0,0,0,0,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,11279,Davie Selke,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,True,Right Center Forward,Delantero,94.98,11,9,1,0,0,0.0998,22,80,11,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,8623,Dejan Ljubicic,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,True,Center Attacking Midfield,Mediocampo,97.12,38,28,1,0,0,0.0059,29,136,11,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,300704,Denis Huseinbašić,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,True,Right Center Midfield,Mediocampo,78.38,37,36,0,0,0,0.0,22,150,11,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,38991,Eric Martel,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,True,Center Defensive Midfield,Mediocampo,78.45,23,22,2,2,0,0.7356,17,97,11,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,134880,Faride Alidou,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,True,Left Center Forward,Delantero,65.1,8,7,0,0,0,0.0,33,83,11,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,8406,Florian Kainz,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,True,Left Center Midfield,Mediocampo,97.12,31,24,0,0,0,0.0,27,139,14,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,8352,Julian Chabot,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,True,Left Center Back,Defensa,97.12,55,50,2,0,0,0.2388,6,168,13,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,10016,Leart Paqarada,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,True,Left Back,Defensa,97.12,54,39,0,0,0,0.0,6,146,12,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,32253,Luca Jannis Kilian,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,False,Right Back,Defensa,2.35,1,0,0,0,0,0.0,1,6,6,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,7095,Marvin Schwäbe,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,True,Goalkeeper,Portero,97.12,48,38,0,0,0,0.0,0,141,5,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,55787,Mathias Flaga Olesen,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,False,Left Defensive Midfield,Mediocampo,18.73,12,10,0,0,0,0.0,1,34,5,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,405983,Max Finkgräfe,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,False,Left Wing,Delantero,32.02,8,6,1,1,0,0.1103,7,36,11,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,29682,Rasmus Carstensen,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,True,Right Back,Defensa,94.77,48,34,0,0,0,0.0,21,173,11,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,72768,Steffen Tigges,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,False,Center Attacking Midfield,Mediocampo,18.67,5,4,0,0,0,0.0,3,23,7,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,35637,Timo Hübers,186,1. FC Köln,Bayer 04 Leverkusen,Visitante,True,Right Center Back,Defensa,97.12,57,48,0,0,0,0.0,17,188,11,0,0,0,3,0,Perdido
+3895107,66687,2023-10-08,7,28239,Adam Hložek,904,Bayer 04 Leverkusen,1. FC Köln,Local,False,Center Forward,Delantero,13.32,2,1,0,0,0,0.0,4,13,6,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,10336,Alejandro Grimaldo García,904,Bayer 04 Leverkusen,1. FC Köln,Local,True,Left Wing Back,Defensa,97.12,89,80,2,1,0,0.1161,17,286,13,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,33401,Amine Adli,904,Bayer 04 Leverkusen,1. FC Köln,Local,False,Left Attacking Midfield,Mediocampo,22.27,9,6,1,0,0,0.0251,10,55,10,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,30606,Edmond Fayçal Tapsoba,904,Bayer 04 Leverkusen,1. FC Köln,Local,True,Left Center Back,Defensa,74.58,74,72,0,0,0,0.0,6,221,9,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,28268,Exequiel Alejandro Palacios,904,Bayer 04 Leverkusen,1. FC Köln,Local,True,Right Defensive Midfield,Mediocampo,97.12,116,112,0,0,0,0.0,16,358,12,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,40724,Florian Wirtz,904,Bayer 04 Leverkusen,1. FC Köln,Local,True,Left Attacking Midfield,Mediocampo,74.85,50,42,5,3,0,0.205,25,218,13,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,3500,Granit Xhaka,904,Bayer 04 Leverkusen,1. FC Köln,Local,True,Left Defensive Midfield,Mediocampo,96.52,110,102,1,0,0,0.0414,11,342,13,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,261630,Gustavo Adolfo Puerta Molano,904,Bayer 04 Leverkusen,1. FC Köln,Local,False,Right Attacking Midfield,Mediocampo,5.52,2,1,0,0,0,0.0,2,8,4,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,32712,Jeremie Frimpong,904,Bayer 04 Leverkusen,1. FC Köln,Local,True,Right Wing Back,Defensa,83.83,26,21,3,2,1,0.7943,18,123,14,1,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,8804,Jonas Hofmann,904,Bayer 04 Leverkusen,1. FC Köln,Local,True,Right Attacking Midfield,Mediocampo,91.6,55,47,3,1,1,0.2708,31,189,9,1,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,8221,Jonathan Tah,904,Bayer 04 Leverkusen,1. FC Köln,Local,True,Center Back,Defensa,97.12,86,84,1,0,0,0.1106,6,272,15,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,8667,Lukáš Hrádecký,904,Bayer 04 Leverkusen,1. FC Köln,Local,True,Goalkeeper,Portero,97.12,29,29,0,0,0,0.0,0,68,5,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,41411,Nathan Tella,904,Bayer 04 Leverkusen,1. FC Köln,Local,False,Right Wing Back,Defensa,13.28,4,4,1,0,0,0.0268,2,22,6,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,27133,Odilon Kossonou,904,Bayer 04 Leverkusen,1. FC Köln,Local,True,Right Center Back,Defensa,97.12,81,73,0,0,0,0.0,9,250,12,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,38004,Piero Martín Hincapié Reyna,904,Bayer 04 Leverkusen,1. FC Köln,Local,False,Left Center Back,Defensa,22.53,25,25,0,0,0,0.0,1,76,6,0,0,3,0,3,Ganado
+3895107,66687,2023-10-08,7,32289,Victor Okoh Boniface,904,Bayer 04 Leverkusen,1. FC Köln,Local,True,Center Forward,Delantero,83.8,17,12,6,3,1,1.352,8,122,12,1,0,3,0,3,Ganado

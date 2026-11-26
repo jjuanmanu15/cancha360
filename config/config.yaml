@@ -1,0 +1,94 @@
+paths:
+  log_file: logs/etl.log
+  bronze_dir: data/bronze
+  silver_dir: data/silver
+  gold_dir: data/gold
+  silver_api_partidos_file: data/silver/silver_api_partidos.csv
+  silver_api_goles_file: data/silver/silver_api_goles.csv
+  silver_sb_partidos_file: data/silver/silver_statsbomb_partidos.csv
+  silver_sb_alineaciones_file: data/silver/silver_statsbomb_alineaciones.csv
+  silver_sb_eventos_file: data/silver/silver_statsbomb_eventos.csv
+  silver_file: data/silver/silver_integrado.csv
+  silver_partidos_integrados_file: data/silver/silver_partidos_integrados.csv
+  gold_file: data/gold/gold_final.csv
+  kpis_file: data/gold/kpis_resumen.csv
+  validation_file: data/gold/validacion_gold.txt
+
+sources:
+  # API REST gratuita y sin API key (comunidad OpenLigaDB). Una sola llamada trae
+  # todos los partidos de la temporada con marcador, jornada y goles (goleador, minuto, penal, autogol)
+  api_openligadb:
+    base_url: https://api.openligadb.de
+    liga: bl1          # 1. Bundesliga
+    temporada: 2023    # temporada 2023/2024
+    timeout: 60
+    reintentos: 3
+
+  # Dataset abierto de eventos de StatsBomb en GitHub (archivos JSON).
+  # competition_id 9 + season_id 281 = 1. Bundesliga 2023/2024 (en competitions.json)
+  github_statsbomb:
+    base_url: https://raw.githubusercontent.com/statsbomb/open-data/master/data
+    competition_id: 9
+    season_id: 281
+    timeout: 120
+    reintentos: 3
+    pausa_seg: 0.2           # pausa entre descargas para no saturar GitHub
+    reutilizar_bronze: true  # si el archivo ya esta en data/bronze no se vuelve a descargar
+
+join:
+  # el partido se identifica por fecha (hora local) + equipo local + equipo visitante
+  llaves: [fecha, local_api, visitante_api]
+  tipo: inner
+
+# nombre del equipo en StatsBomb -> nombre del equipo en la API (OpenLigaDB)
+# si cambias de liga o temporada hay que completar esta tabla; el ETL avisa que equipos faltan
+equipos_alias:
+  Bayer Leverkusen: Bayer 04 Leverkusen
+  RB Leipzig: RB Leipzig
+  Borussia Mönchengladbach: Borussia Mönchengladbach
+  Darmstadt 98: SV Darmstadt 98
+  Bayern Munich: FC Bayern München
+  FC Heidenheim: 1. FC Heidenheim 1846
+  FSV Mainz 05: 1. FSV Mainz 05
+  FC Köln: 1. FC Köln
+  Wolfsburg: VfL Wolfsburg
+  Union Berlin: 1. FC Union Berlin
+  VfB Stuttgart: VfB Stuttgart
+  Borussia Dortmund: Borussia Dortmund
+  Bochum: VfL Bochum
+  Hoffenheim: TSG Hoffenheim
+  Werder Bremen: SV Werder Bremen
+  Eintracht Frankfurt: Eintracht Frankfurt
+  Augsburg: FC Augsburg
+  Freiburg: SC Freiburg
+
+# agrupacion de posiciones de StatsBomb (se evalua en orden, gana la primera palabra que aparezca en el nombre)
+posiciones_grupo:
+  - [Goalkeeper, Portero]
+  - [Back, Defensa]        # Center Back, Left/Right Back y Wing Back
+  - [Midfield, Mediocampo]
+  - [Wing, Delantero]
+  - [Forward, Delantero]
+  - [Striker, Delantero]
+
+# eventos que NO cuentan como "participacion" del jugador (no son acciones de juego)
+eventos_no_participacion:
+  - Starting XI
+  - Substitution
+  - Tactical Shift
+  - Half Start
+  - Half End
+  - Injury Stoppage
+  - Referee Ball-Drop
+  - Player Off
+  - Player On
+
+gold:
+  min_minutos_ranking: 450   # minimo de minutos (5 partidos de 90) para entrar a rankings y promedios por posicion
+  min_minutos_partido: 45    # minimo de minutos en un partido para usarlo en la medida de constancia
+  min_partidos_constancia: 3 # minimo de partidos validos para calcular la constancia
+
+
+load:
+  modo: postgres     # simulado | postgres
+  esquema: futbol

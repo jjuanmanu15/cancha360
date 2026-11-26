@@ -1,0 +1,17 @@
+VALIDACION DE LA CAPA GOLD
+Jugadores: 133
+Partidos integrados: 7
+
+[OK] Gold no esta vacio
+[OK] Un solo registro por jugador
+[OK] Minutos totales positivos
+[OK] Porcentaje de pases completos entre 0 y 100
+[OK] Tiros a puerta no superan a los tiros
+[OK] Goles no superan a los tiros
+[OK] Rankings consistentes (1 = mayor valor en su posicion)
+[OK] Todos los partidos de gold tienen contraparte en la API
+
+Comprobaciones cruzadas entre fuentes (no detienen el proceso):
+[OK] Marcador de la API igual al de StatsBomb
+[OK] Marcador de la API igual a los goles de los eventos de StatsBomb
+[OK] Todos los goles de la API se vincularon a un jugador

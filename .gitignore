@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/
+logs/
+.streamlit/
+.vscode/
+airflow/.env
+airflow/logs/
+*.zip
+*.rar
+*.7z

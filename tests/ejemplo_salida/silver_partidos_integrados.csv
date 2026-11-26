@@ -1,0 +1,8 @@
+match_id,fecha,match_week,home_team_id,home_team_name,away_team_id,away_team_name,home_score,away_score,local_api,visitante_api,partido_id_api,fecha_utc,temporada,jornada,local_id,visitante_id,goles_local,goles_visitante,goles_local_ht,goles_visitante_ht,resultado,puntos_local,puntos_visitante,goles_eventos_local,goles_eventos_visitante,marcador_coincide_api_sb,marcador_coincide_eventos,goles_api_total,goles_api_vinculados
+3895052,2023-08-19,1,904,Bayer Leverkusen,182,RB Leipzig,3,2,Bayer 04 Leverkusen,RB Leipzig,66633,2023-08-19 13:30,2023,1,6,1635,3,2,2,1,L,3,0,3,2,True,True,5,5
+3895060,2023-08-26,2,185,Borussia Mönchengladbach,904,Bayer Leverkusen,0,3,Borussia Mönchengladbach,Bayer 04 Leverkusen,66643,2023-08-26 16:30,2023,2,87,6,0,3,0,2,V,0,3,0,3,True,True,3,3
+3895067,2023-09-02,3,904,Bayer Leverkusen,872,Darmstadt 98,5,1,Bayer 04 Leverkusen,SV Darmstadt 98,66650,2023-09-02 13:30,2023,3,6,118,5,1,1,1,L,3,0,5,1,True,True,6,6
+3895074,2023-09-15,4,169,Bayern Munich,904,Bayer Leverkusen,2,2,FC Bayern München,Bayer 04 Leverkusen,66657,2023-09-15 18:30,2023,4,40,6,2,2,1,1,E,1,1,2,2,True,True,4,4
+3895086,2023-09-24,5,904,Bayer Leverkusen,201,FC Heidenheim,4,1,Bayer 04 Leverkusen,1. FC Heidenheim 1846,66669,2023-09-24 13:30,2023,5,6,199,4,1,1,0,L,3,0,4,1,True,True,5,5
+3895095,2023-09-30,6,177,FSV Mainz 05,904,Bayer Leverkusen,0,3,1. FSV Mainz 05,Bayer 04 Leverkusen,66678,2023-09-30 13:30,2023,6,81,6,0,3,0,1,V,0,3,0,3,True,True,3,3
+3895107,2023-10-08,7,904,Bayer Leverkusen,186,FC Köln,3,0,Bayer 04 Leverkusen,1. FC Köln,66687,2023-10-08 13:30,2023,7,6,65,3,0,2,0,L,3,0,3,0,True,True,3,3

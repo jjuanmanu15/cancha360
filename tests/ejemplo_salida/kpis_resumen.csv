@@ -1,0 +1,17 @@
+kpi,valor
+jugadores_en_gold,133
+jugadores_con_muestra_suficiente,11
+partidos_integrados,7
+equipos_en_gold,8
+partidos_marcador_api_igual_statsbomb,7 de 7
+goles_api_vinculados_a_jugador,29 de 29
+jugadores_perfil_bajo_volumen,4
+jugadores_perfil_mixto,4
+jugadores_perfil_portero,1
+jugadores_perfil_ofensivo,1
+jugadores_perfil_presionador,1
+top5_pases_p90,Granit Xhaka (94.3); Exequiel Alejandro Palacios (93.2); Edmond Fayçal Tapsoba (81.0); Jonathan Tah (62.8); Odilon Kossonou (62.3)
+top5_tiros_p90,Victor Okoh Boniface (6.39); Jonas Hofmann (2.63); Florian Wirtz (2.21); Alejandro Grimaldo García (1.73); Jeremie Frimpong (1.44)
+top5_presiones_p90,Florian Wirtz (22.3); Jonas Hofmann (17.6); Exequiel Alejandro Palacios (13.9); Alejandro Grimaldo García (11.6); Jeremie Frimpong (11.3)
+top5_goles,Victor Okoh Boniface (7); Jonas Hofmann (4); Alejandro Grimaldo García (2); Jonathan Tah (2); Jeremie Frimpong (2)
+top5_mas_constantes_menor_cv,Lukáš Hrádecký (0.15); Jonas Hofmann (0.17); Victor Okoh Boniface (0.19); Jonathan Tah (0.20); Odilon Kossonou (0.21)
