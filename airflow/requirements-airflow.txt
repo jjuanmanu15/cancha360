@@ -1,0 +1,10 @@
+psycopg2-binary
+pandas
+sqlalchemy
+python-dotenv
+requests
+PyYAML
+pandas
+numpy
+psycopg2-binary
+python-dotenv
